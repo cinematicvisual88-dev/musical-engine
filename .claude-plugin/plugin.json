@@ -1,0 +1,6 @@
+{
+  "name": "usage-meter",
+  "version": "0.2.0",
+  "description": "A usage line above the prompt and a Usage card beside the chat: session and weekly limits, resets, chat tokens and cache. Real figures only.",
+  "types": "./types/index.d.ts"
+}
