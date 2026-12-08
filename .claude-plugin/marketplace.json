@@ -1,0 +1,5 @@
+{
+  "name": "usage-meter",
+  "owner": { "name": "cinematicvisual88-dev" },
+  "plugins": [{ "name": "usage-meter", "source": "./" }]
+}
